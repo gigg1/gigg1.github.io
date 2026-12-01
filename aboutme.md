@@ -1,12 +1,9 @@
 ---
 layout: page
 title: About Me
-share-title: "About Mutong LIU — PhD Student at Hong Kong Baptist University"
+share-title: "About Mutong LIU — Ph.D. at Hong Kong Baptist University"
 share-description: >-
-  Mutong LIU is a PhD student in Computer Science at Hong Kong Baptist University,
-  co-supervised by Prof. Yang LIU and Prof. Jiming LIU. Previously a Bachelor of
-  Engineering at Southwest University. Research interests: artificial intelligence,
-  machine learning, reinforcement learning and epidemic modeling.
+  Dr. Mutong LIU holds a Ph.D. in Computer Science from Hong Kong Baptist University, where she was co-supervised by Prof. Yang LIU and Prof. Jiming LIU. She received her B.Eng. degree from Southwest University. Her research interests include artificial intelligence, machine learning, reinforcement learning, and epidemic modeling.
 show-avatar: false
 ---
 
@@ -47,7 +44,7 @@ show-avatar: false
   </div>
   <div class="profile-intro__text">
 
-<p>Hello there! I am <strong>Mutong LIU</strong> (刘牧潼), a Ph.D. candidate in the <strong><a href="https://www.comp.hkbu.edu.hk/v1/">Department of Computer Science at Hong Kong Baptist University</a></strong>, supervised by <strong><a href="https://www.comp.hkbu.edu.hk/v1/?page=profile&id=csygliu">Prof. Yang LIU</a></strong> and co-supervised by <strong><a href="https://www.comp.hkbu.edu.hk/v1/?page=profile&id=jiming">Prof. Jiming LIU</a></strong>. Prior to that, I received a Bachelor of Engineering from Southwest University (Chongqing, China).</p>
+<p>Hello there! I am <strong>Mutong LIU</strong> (刘牧潼), a recent Ph.D. graduate in the <strong><a href="https://www.comp.hkbu.edu.hk/v1/">Department of Computer Science at Hong Kong Baptist University</a></strong>, supervised by <strong><a href="https://www.comp.hkbu.edu.hk/v1/?page=profile&id=csygliu">Prof. Yang LIU</a></strong> and co-supervised by <strong><a href="https://www.comp.hkbu.edu.hk/v1/?page=profile&id=jiming">Prof. Jiming LIU</a></strong>. Prior to that, I received my Bachelor of Engineering from Southwest University (Chongqing, China).</p>
 <p>My primary research interests include <strong>artificial intelligence, machine learning, reinforcement learning, computational epidemiology, and complex system modeling</strong>, specifically focusing on developing multi-agent reinforcement learning algorithms, physical/epidemiological-informed machine learning methods, and spatiotemporal prediction and analysis approaches, as well as their applications in practical scenarios.</p>
 <!--I also maintain a broad interest in methodology development of multi-agent RL and spatiotemporal analytics.-->
 <!--developing and leveraging methodology in machine learning (ML) and reinforcement learning (RL) combined with epidemiological modeling to assess, predict, and control infectious diseases risk. I also maintain a broad interest in methodology development of multi-agent RL and spatiotemporal analytics.-->
