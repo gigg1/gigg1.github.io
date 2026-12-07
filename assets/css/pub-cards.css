@@ -47,6 +47,29 @@
   transform: translateY(-3px) scale(1.008);
   box-shadow: 0 14px 30px rgba(143, 102, 112, 0.16);
 }
+/* Conference entries swap the rose accent for a light blue one; journal entries
+   keep the rose accent above. Longhand border-*-color on purpose — the
+   shorthand would also reset border-left-color. The link/tag overrides sit
+   after the base .pub-card rules further down (equal specificity, so source
+   order decides). */
+.pub-card--conference {
+  border-top-color: rgba(168, 196, 217, 0.55);
+  border-right-color: rgba(168, 196, 217, 0.55);
+  border-bottom-color: rgba(168, 196, 217, 0.55);
+  border-left-color: rgba(126, 163, 194, 0.6);
+}
+.pub-card--conference:hover {
+  border-left-color: rgba(104, 145, 179, 0.72);
+  box-shadow: 0 14px 30px rgba(126, 163, 194, 0.22);
+}
+.pub-card--conference .pub-thumb {
+  border-color: rgba(168, 196, 217, 0.32);
+}
+/* The filter sets hidden on cards; .pub-card's own display:grid would win over
+   the UA [hidden] rule, so restate it. */
+.pub-list .pub-card[hidden] {
+  display: none;
+}
 .pub-card .pub-thumb {
   grid-area: thumb;
   width: 100%;
@@ -154,6 +177,32 @@
 }
 .pub-card .pub-links a:hover {
   color: #7d5461;
+}
+
+/* Conference cards are blue all the way through: title link, [paper]/[poster]
+   links and the year/note pills. #3f6884 measures 5.96 on white and 5.21 on the
+   blue pill tint, so it clears WCAG AA where the rose palette would not. These
+   must stay after the base rules above — equal specificity, later wins. */
+.pub-card--conference .pub-title a {
+  color: #3f6884;
+}
+.pub-card--conference .pub-title a:hover {
+  color: #2f5470;
+}
+.pub-card--conference .pub-links a {
+  color: #3f6884;
+}
+.pub-card--conference .pub-links a:hover {
+  color: #2f5470;
+}
+.pub-card--conference .pub-tag,
+.pub-card--conference .pub-note-tag {
+  border-color: rgba(126, 163, 194, 0.45);
+  background: rgba(141, 175, 201, 0.16);
+  color: #3f6884;
+}
+.pub-card--conference .pub-meta {
+  color: #4d728c;
 }
 
 /* Lightbox: 点击缩略图放大查看（毛玻璃风格） */

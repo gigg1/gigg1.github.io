@@ -1,9 +1,21 @@
 # ========== Published ==========
+- key: dcgposter
+  title: "Diametric Coordination Graphs for Cooperative Epidemic Control"
+  authors: "Mutong Liu, Yang Liu, and Jiming Liu"
+  venue: "Presented at the GraphML Workshop at ACML 2026, Melbourne, Australia"
+  year: 2026
+  type: conference
+  status: published
+  links:
+    poster: "/posters/2026-GraphML-ACML-PosterLMT-3.pdf"
+  img: "/assets/img/papers/2026-DiaCoG-ACML.png"
+
 - key: dcg
   title: "Probing Diametric Coordination Graphs for Multi-Agent Reinforcement Learning"
   authors: "Mutong Liu, Tiantian He, Yang Liu, Jiming Liu, and Yew-Soon Ong"
   venue: "Artificial Intelligence, volume 359, 104603"
   year: 2026
+  type: journal
   extra_note: "CCF-A"
   status: published
   links:
@@ -18,6 +30,7 @@
   authors: "Mutong Liu, Yang Liu, and Jiming Liu"
   venue: "Proceedings of the 2025 IEEE/WIC International Conference on Web Intelligence and Intelligent Agent Technology (WI-IAT)"
   year: 2025
+  type: conference
   status: published
   links:
     pdf: "/papers/2025-Empowering-WI.pdf"
@@ -31,6 +44,7 @@
   authors: "Mutong Liu, Yang Liu, and Jiming Liu"
   venue: "ACM Computing Survey, 57(8), Article 212"
   year: 2025
+  type: journal
   status: published
   extra_note: "2025 Impact Factor: 30.4 (ranked 1/146 in Computer Science Theory & Methods)"
   links:
@@ -44,6 +58,7 @@
   authors: "Mutong Liu, Yang Liu, and Jiming Liu"
   venue: "Proceedings of the 32nd ACM International Conference on Information and Knowledge Management (CIKM '23)"
   year: 2023
+  type: conference
   status: published
   links:
     pdf: "/papers/2023-Epidemiology-aware-CIKM.pdf"
@@ -57,6 +72,7 @@
   authors: "Mutong Liu, Yang Liu, Ly Po, Shang Xia, Rekol Huy, Xiao-Nong Zhou, and Jiming Liu"
   venue: "Infectious Disease Modelling, 8(1), 253-269"
   year: 2023
+  type: journal
   status: published
   links:
     pdf: "/papers/2023-Assessing-IDM.pdf"
@@ -69,6 +85,7 @@
   authors: "Jinfu Ren*, Mutong Liu*, Yang Liu, and Jiming Liu"
   venue: "Infectious Diseases of Poverty, 11(1), 1-11"
   year: 2022
+  type: journal
   status: published
   links:
     pdf: "/papers/2022-Optimal-IDP.pdf"
@@ -80,6 +97,7 @@
   authors: "Jinfu Ren, Mutong Liu, Yang Liu, and Jiming Liu"
   venue: "Infectious Diseases of Poverty, 12(1), 1-20"
   year: 2023
+  type: journal
   extra_note: "Feature article"
   status: published
   links:
@@ -92,6 +110,7 @@
   authors: "Li Tao, Mutong Liu, Zili Zhang, and Liang Luo"
   venue: "Frontiers in Physics, 9, 766615"
   year: 2022
+  type: journal
   status: published
   links:
     pdf: "/papers/2022-Identifying-Frontiers.pdf"

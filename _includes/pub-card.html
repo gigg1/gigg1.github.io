@@ -5,7 +5,8 @@
 {%- endcomment -%}
 {%- assign pub = include.pub -%}
 {%- assign lvl = include.level | default: 3 -%}
-<div class="pub-card">
+{%- assign ptype = pub.type | default: "journal" -%}
+<div class="pub-card pub-card--{{ ptype }}" data-pub-type="{{ ptype }}">
   {%- if pub.img %}
   <div class="pub-thumb">
     <img src="{{ pub.img }}" alt="{{ pub.title }}" onclick="openPubLightbox(this)">
