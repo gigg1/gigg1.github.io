@@ -292,120 +292,62 @@ Email address: <a href="mailto:csmtliu@comp.hkbu.edu.hk">csmtliu@comp.hkbu.edu.h
     color: #c07b90;
     font-size: 0.8rem;
   }
-  /* ===== 出版物类型筛选：All / Journal / Conference =====
-     每个按钮自带强调色（玫瑰棕 = Journal，浅蓝 = Conference），与卡片左侧
-     竖条颜色一一对应。Selectors are doubled up (.pub-filter .pub-filter__x)
-     because the .container-md p/span rules above are (0,2,0) and would
-     otherwise force black text. */
+  /* Publication filter styled as a single segmented control. */
   .pub-filter {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: 0.5rem;
-    margin: 0 0 1.1rem;
+    gap: 0.12rem;
+    width: fit-content;
+    max-width: 100%;
+    box-sizing: border-box;
+    margin: 0 0 1.25rem;
+    padding: 0.28rem;
+    border: 1px solid rgba(216, 167, 173, 0.42);
+    border-radius: 999px;
+    background: #fffdfa;
+    box-shadow: 0 3px 12px rgba(143, 102, 112, 0.08);
   }
   .pub-filter .pub-filter__btn {
-    --pub-accent: #c9a3ab;
-    --pub-accent-soft: rgba(216, 167, 173, 0.16);
-    --pub-accent-ink: #7d5461;
-    --pub-accent-ring: rgba(185, 137, 146, 0.8);
-    --pub-accent-shadow: rgba(143, 102, 112, 0.12);
     display: inline-flex;
     align-items: center;
-    gap: 0.42rem;
+    gap: 0.38rem;
     margin: 0;
-    padding: 0.34rem 0.86rem;
-    border: 1px solid rgba(216, 167, 173, 0.55);
+    padding: 0.48rem 0.9rem;
+    border: 1px solid transparent;
     border-radius: 999px;
-    background: #ffffff;
-    color: #7d5461;
+    background: transparent;
+    color: #665a54;
     font-family: inherit;
-    font-size: 0.8rem;
+    font-size: 0.88rem;
     font-weight: 700;
     line-height: 1.2;
     letter-spacing: 0.01em;
     cursor: pointer;
+    white-space: nowrap;
     transition: background 180ms ease, border-color 180ms ease,
                 box-shadow 180ms ease, color 180ms ease, transform 180ms ease;
   }
-  .pub-filter .pub-filter__btn::before {
-    flex: 0 0 auto;
-    width: 0.46rem;
-    height: 0.46rem;
-    border-radius: 999px;
-    background: var(--pub-accent);
-    content: "";
-  }
-  /* All: plain black on white, so it reads as the neutral reset control. */
-  .pub-filter .pub-filter__btn[data-filter="all"] {
-    --pub-accent: #222222;
-    --pub-accent-soft: rgba(34, 34, 34, 0.07);
-    --pub-accent-ink: #222222;
-    --pub-accent-ring: rgba(34, 34, 34, 0.55);
-    --pub-accent-shadow: rgba(34, 34, 34, 0.12);
-    border-color: rgba(34, 34, 34, 0.26);
-    color: #222222;
-  }
-  /* Conference: border and label both blue, matching its cards. */
-  .pub-filter .pub-filter__btn[data-filter="conference"] {
-    --pub-accent: #8dafc9;
-    --pub-accent-soft: rgba(141, 175, 201, 0.2);
-    --pub-accent-ink: #2f5470;
-    --pub-accent-ring: rgba(126, 163, 194, 0.85);
-    --pub-accent-shadow: rgba(126, 163, 194, 0.18);
-    border-color: rgba(126, 163, 194, 0.7);
-    color: #3f6884;
-  }
   .pub-filter .pub-filter__btn:hover {
-    border-color: var(--pub-accent-ring);
-    background: var(--pub-accent-soft);
-    color: var(--pub-accent-ink);
-    box-shadow: var(--pub-accent-shadow) 0 6px 16px;
+    background: rgba(216, 167, 173, 0.12);
+    color: #4b3b37;
     transform: translateY(-1px);
   }
   .pub-filter .pub-filter__btn:focus-visible {
-    outline: 2px solid var(--pub-accent-ink);
+    outline: 2px solid #8f6670;
     outline-offset: 2px;
   }
   .pub-filter .pub-filter__btn.is-active {
-    border-color: var(--pub-accent-ring);
-    background: var(--pub-accent-soft);
-    color: var(--pub-accent-ink);
-    box-shadow: var(--pub-accent-shadow) 0 3px 12px;
-  }
-  .pub-filter .pub-filter__btn[data-filter="all"].is-active {
-    border-color: #222222;
-    background: #222222;
-    color: #ffffff;
-    box-shadow: rgba(34, 34, 34, 0.22) 0 6px 18px;
-  }
-  .pub-filter .pub-filter__btn[data-filter="all"].is-active::before {
-    background: #ffffff;
-  }
-  .pub-filter .pub-filter__btn[data-filter="conference"].is-active {
-    border-color: #7ea3c2;
-    color: #2f5470;
+    border-color: rgba(216, 167, 173, 0.32);
+    background: #f2e7df;
+    color: #342b27;
+    box-shadow: 0 2px 6px rgba(143, 102, 112, 0.12);
   }
   .pub-filter .pub-filter__btn .pub-filter__count {
-    padding: 0.06rem 0.34rem;
-    border-radius: 999px;
-    background: var(--pub-accent-soft);
-    color: var(--pub-accent-ink);
-    font-size: 0.68rem;
-    font-weight: 780;
-    line-height: 1.3;
-  }
-  .pub-filter .pub-filter__btn[data-filter="all"] .pub-filter__count {
-    background: rgba(34, 34, 34, 0.08);
-    color: #222222;
-  }
-  .pub-filter .pub-filter__btn[data-filter="all"].is-active .pub-filter__count {
-    background: #ffffff;
-    color: #222222;
-  }
-  .pub-filter .pub-filter__btn[data-filter="conference"] .pub-filter__count {
-    background: rgba(141, 175, 201, 0.24);
-    color: #2f5470;
+    color: #766b64;
+    font-size: 0.76rem;
+    font-weight: 600;
+    line-height: 1;
   }
   .container-md .pub-filter__empty {
     margin: 0.2rem 0 0;
@@ -419,6 +361,13 @@ Email address: <a href="mailto:csmtliu@comp.hkbu.edu.hk">csmtliu@comp.hkbu.edu.h
     }
     .pub-filter .pub-filter__btn:hover {
       transform: none;
+    }
+  }
+  @media (max-width: 480px) {
+    .pub-filter {
+      width: 100%;
+      flex-wrap: nowrap;
+      overflow-x: auto;
     }
   }
 </style>
